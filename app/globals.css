@@ -98,11 +98,38 @@ h3,
 .panel,
 .chapter-card,
 .feed-card,
-.auth-card {
+.auth-card,
+.podcast {
   background: color-mix(in srgb, var(--card) 92%, black);
   border: 1px solid var(--line);
   border-radius: var(--radius);
   box-shadow: var(--shadow);
+}
+
+.podcast {
+  margin-top: 18px;
+  padding: 20px 22px;
+}
+
+.podcast-head {
+  margin-bottom: 16px;
+}
+
+.podcast-head strong {
+  display: block;
+  margin: 4px 0 6px;
+  font-size: 1.05rem;
+}
+
+.podcast-controls {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+  margin-bottom: 14px;
+}
+
+.podcast-meta {
+  margin-top: 10px;
 }
 
 .hero-card {
